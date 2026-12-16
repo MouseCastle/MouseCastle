@@ -1,141 +1,172 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 276" width="920" height="276" role="img" aria-label="MouseCastle Tools: mousepeek, mousepad, mousetrap">
-  <rect x="0.5" y="0.5" width="919" height="275" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 278" width="980" height="278" role="img" aria-label="MouseCastle Tools: mousepeek, mousepad, mousetrap, mouselens">
+  <rect x="0.5" y="0.5" width="979" height="277" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
 
   <!-- Header -->
-  <text x="36" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16.5" font-weight="700" fill="#13294B">MouseCastle Tools</text>
-  <text x="36" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#475569">Standalone mechanical tools for systems codebases and AI coding agents — use any independently</text>
+  <text x="34" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16.5" font-weight="700" fill="#13294B">MouseCastle Tools</text>
+  <text x="34" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#475569">Standalone mechanical tools for systems codebases and AI coding agents — use any independently</text>
 
   <!-- Subtle column separators (zero arrows, zero numbering) -->
-  <line x1="311" y1="80" x2="311" y2="246" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
-  <line x1="609" y1="80" x2="609" y2="246" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="253" y1="80" x2="253" y2="246" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="490" y1="80" x2="490" y2="246" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="726" y1="80" x2="726" y2="246" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
 
   
   <g>
     
   <g id="vis-mousepeek">
-    <!-- Subtle framed stage -->
-    <rect x="70" y="76" width="184" height="78" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="43" y="76" width="184" height="78" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
 
     <!-- Left: Source code file with bounded slice highlight -->
-    <rect x="80" y="85" width="72" height="60" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-    <!-- Muted lines above -->
-    <rect x="88" y="92" width="32" height="3.2" rx="1.6" fill="#CBD5E1"/>
-    <rect x="88" y="99" width="46" height="3.2" rx="1.6" fill="#CBD5E1"/>
-    <!-- Highlighted bounded slice -->
-    <rect x="83" y="105" width="66" height="22" rx="3.5" fill="#E0F2FE"/>
-    <rect x="83" y="105" width="2.6" height="22" rx="1.3" fill="#0B6E99"/>
-    <rect x="90" y="110" width="42" height="3.5" rx="1.75" fill="#0B6E99"/>
-    <rect x="94" y="118" width="34" height="3.2" rx="1.6" fill="#0B6E99" opacity="0.65"/>
-    <!-- Muted line below -->
-    <rect x="88" y="133" width="38" height="3.2" rx="1.6" fill="#CBD5E1"/>
+    <rect x="53" y="85" width="72" height="60" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="61" y="92" width="32" height="3.2" rx="1.6" fill="#CBD5E1"/>
+    <rect x="61" y="99" width="46" height="3.2" rx="1.6" fill="#CBD5E1"/>
+    <rect x="56" y="105" width="66" height="22" rx="3.5" fill="#E0F2FE"/>
+    <rect x="56" y="105" width="2.6" height="22" rx="1.3" fill="#0B6E99"/>
+    <rect x="63" y="110" width="42" height="3.5" rx="1.75" fill="#0B6E99"/>
+    <rect x="67" y="118" width="34" height="3.2" rx="1.6" fill="#0B6E99" opacity="0.65"/>
+    <rect x="61" y="133" width="38" height="3.2" rx="1.6" fill="#CBD5E1"/>
 
     <!-- Dashed link from slice to AST target -->
-    <path d="M 152 116 L 176 116" stroke="#0B6E99" stroke-width="1.3" stroke-dasharray="2.5,2.5"/>
+    <path d="M 125 116 L 149 116" stroke="#0B6E99" stroke-width="1.3" stroke-dasharray="2.5,2.5"/>
 
     <!-- Right: Structured AST / Call-Graph Tree -->
-    <!-- Tree branches -->
-    <path d="M 184 97 L 184 134" stroke="#CBD5E1" stroke-width="1.3" stroke-linecap="round"/>
-    <path d="M 184 116 L 198 116" stroke="#0B6E99" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 184 134 L 198 134" stroke="#CBD5E1" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 157 97 L 157 134" stroke="#CBD5E1" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 157 116 L 171 116" stroke="#0B6E99" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 157 134 L 171 134" stroke="#CBD5E1" stroke-width="1.3" stroke-linecap="round"/>
 
-    <!-- Root node -->
-    <circle cx="184" cy="97" r="4" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
-    <rect x="194" y="95" width="42" height="3.6" rx="1.8" fill="#475569" opacity="0.65"/>
+    <circle cx="157" cy="97" r="4" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+    <rect x="167" y="95" width="42" height="3.6" rx="1.8" fill="#475569" opacity="0.65"/>
 
-    <!-- Active target symbol node -->
-    <circle cx="201" cy="116" r="7.5" fill="#E0F2FE"/>
-    <circle cx="201" cy="116" r="4.2" fill="#0B6E99"/>
-    <rect x="211" y="114" width="32" height="4" rx="2" fill="#0B6E99"/>
+    <circle cx="174" cy="116" r="7.5" fill="#E0F2FE"/>
+    <circle cx="174" cy="116" r="4.2" fill="#0B6E99"/>
+    <rect x="184" y="114" width="32" height="4" rx="2" fill="#0B6E99"/>
 
-    <!-- Sibling muted node -->
-    <circle cx="201" cy="134" r="3.6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-    <rect x="211" y="132.2" width="26" height="3.2" rx="1.6" fill="#CBD5E1"/>
+    <circle cx="174" cy="134" r="3.6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="184" y="132.2" width="26" height="3.2" rx="1.6" fill="#CBD5E1"/>
   </g>
-    <text x="162" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#0B6E99">CODE NAVIGATION</text>
-    <text x="162" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A">mousepeek</text>
-    <text x="162" y="224" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">Locate structure &amp; call paths</text>
-    <text x="162" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">within bounded context</text>
+    <text x="135" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.055em" fill="#0B6E99">CODE NAVIGATION</text>
+    <text x="135" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#0F172A">mousepeek</text>
+    <text x="135" y="224" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#475569">Locate structure &amp; call paths</text>
+    <text x="135" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#475569">within bounded context</text>
   </g>
 
   <g>
     
   <g id="vis-mousepad">
-    <!-- Subtle framed stage -->
-    <rect x="368" y="76" width="184" height="78" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="280" y="76" width="184" height="78" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
 
     <!-- Main Handbook Page Card -->
-    <rect x="380" y="84" width="134" height="62" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-    <!-- Left Sidebar TOC -->
-    <line x1="406" y1="84" x2="406" y2="146" stroke="#E2E8F0" stroke-width="1"/>
-    <rect x="385" y="91" width="16" height="3.4" rx="1.7" fill="#0F766E"/>
-    <rect x="385" y="99" width="14" height="2.6" rx="1.3" fill="#CBD5E1"/>
-    <rect x="385" y="105" width="12" height="2.6" rx="1.3" fill="#CBD5E1"/>
-    <rect x="385" y="111" width="15" height="2.6" rx="1.3" fill="#CBD5E1"/>
+    <rect x="292" y="84" width="134" height="62" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="318" y1="84" x2="318" y2="146" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="297" y="91" width="16" height="3.4" rx="1.7" fill="#0F766E"/>
+    <rect x="297" y="99" width="14" height="2.6" rx="1.3" fill="#CBD5E1"/>
+    <rect x="297" y="105" width="12" height="2.6" rx="1.3" fill="#CBD5E1"/>
+    <rect x="297" y="111" width="15" height="2.6" rx="1.3" fill="#CBD5E1"/>
 
-    <!-- Page Header & Prose -->
-    <rect x="413" y="90" width="54" height="4.2" rx="2" fill="#0F172A" opacity="0.82"/>
-    <rect x="413" y="98" width="84" height="2.6" rx="1.3" fill="#CBD5E1"/>
+    <rect x="325" y="90" width="54" height="4.2" rx="2" fill="#0F172A" opacity="0.82"/>
+    <rect x="325" y="98" width="84" height="2.6" rx="1.3" fill="#CBD5E1"/>
 
     <!-- Embedded Miniature Non-Box Diagram inside page -->
-    <rect x="413" y="104" width="92" height="23" rx="3.5" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
-    <path d="M 421 121 C 433 121, 438 110, 452 110 C 464 110, 469 116, 480 111" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linecap="round"/>
-    <circle cx="421" cy="121" r="2.5" fill="#0F766E"/>
-    <circle cx="452" cy="110" r="2.8" fill="#0F766E"/>
-    <circle cx="480" cy="111" r="2.5" fill="#C2590A"/>
+    <rect x="325" y="104" width="92" height="23" rx="3.5" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
+    <path d="M 333 121 C 345 121, 350 110, 364 110 C 376 110, 381 116, 392 111" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="333" cy="121" r="2.5" fill="#0F766E"/>
+    <circle cx="364" cy="110" r="2.8" fill="#0F766E"/>
+    <circle cx="392" cy="111" r="2.5" fill="#C2590A"/>
 
     <!-- Inline #ref chip -->
-    <rect x="413" y="132" width="32" height="7.5" rx="3.75" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="0.9"/>
-    <rect x="418" y="134.6" width="22" height="2.2" rx="1.1" fill="#0F766E"/>
+    <rect x="325" y="132" width="32" height="7.5" rx="3.75" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="0.9"/>
+    <rect x="330" y="134.6" width="22" height="2.2" rx="1.1" fill="#0F766E"/>
 
     <!-- Floating Source-Hydrated Code Popover overlapping bottom-right -->
-    <rect x="485" y="115" width="57" height="33" rx="5" fill="#0F172A" stroke="#0F766E" stroke-width="1.1"/>
-    <circle cx="491.5" cy="120.5" r="1.5" fill="#0F766E"/>
-    <rect x="496" y="119.3" width="26" height="2.4" rx="1.2" fill="#94A3B8" opacity="0.8"/>
-    <line x1="485" y1="125" x2="542" y2="125" stroke="#0F766E" stroke-width="0.6" opacity="0.45"/>
-    <rect x="491" y="129" width="34" height="2.5" rx="1.25" fill="#38BDF8"/>
-    <rect x="495" y="134.5" width="38" height="2.5" rx="1.25" fill="#34D399"/>
-    <rect x="491" y="140" width="24" height="2.5" rx="1.25" fill="#94A3B8"/>
+    <rect x="397" y="115" width="57" height="33" rx="5" fill="#0F172A" stroke="#0F766E" stroke-width="1.1"/>
+    <circle cx="403.5" cy="120.5" r="1.5" fill="#0F766E"/>
+    <rect x="408" y="119.3" width="26" height="2.4" rx="1.2" fill="#94A3B8" opacity="0.8"/>
+    <line x1="397" y1="125" x2="454" y2="125" stroke="#0F766E" stroke-width="0.6" opacity="0.45"/>
+    <rect x="403" y="129" width="34" height="2.5" rx="1.25" fill="#38BDF8"/>
+    <rect x="407" y="134.5" width="38" height="2.5" rx="1.25" fill="#34D399"/>
+    <rect x="403" y="140" width="24" height="2.5" rx="1.25" fill="#94A3B8"/>
   </g>
-    <text x="460" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#0F766E">LIVING DOCUMENTATION</text>
-    <text x="460" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A">mousepad</text>
-    <text x="460" y="224" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">Turn codebases &amp; domains into</text>
-    <text x="460" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">offline handbooks and visuals</text>
+    <text x="372" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.055em" fill="#0F766E">LIVING DOCUMENTATION</text>
+    <text x="372" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#0F172A">mousepad</text>
+    <text x="372" y="224" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#475569">Turn codebases &amp; domains into</text>
+    <text x="372" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#475569">offline handbooks and visuals</text>
   </g>
 
   <g>
     
   <g id="vis-mousetrap">
-    <!-- Subtle framed stage -->
-    <rect x="666" y="76" width="184" height="78" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="516" y="76" width="184" height="78" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
 
-    <!-- Subtle shaded regime under ceiling -->
-    <polygon points="690,138 761,96 816,96 816,140" fill="#FFEDD5" opacity="0.35"/>
+    <polygon points="540,138 611,96 666,96 666,140" fill="#FFEDD5" opacity="0.35"/>
+    <path d="M 536 88 L 536 140 L 682 140" fill="none" stroke="#CBD5E1" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="611" y1="96" x2="611" y2="140" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+    <path d="M 541 137 L 611 96 L 666 96" fill="none" stroke="#13294B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- Axes -->
-    <path d="M 686 88 L 686 140 L 832 140" fill="none" stroke="#CBD5E1" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="571" cy="129" r="3.4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
 
-    <!-- Dashed vertical ridge line -->
-    <line x1="761" y1="96" x2="761" y2="140" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="637" y1="120" x2="637" y2="100" stroke="#C2590A" stroke-width="1.4" stroke-dasharray="2.5,2"/>
+    <path d="M 633.5 104 L 637 99.5 L 640.5 104" fill="none" stroke="#C2590A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="637" cy="120" r="8.5" fill="#FFEDD5"/>
+    <circle cx="637" cy="120" r="4.5" fill="#C2590A"/>
 
-    <!-- Roofline Envelope (Bandwidth Slope + Compute Ceiling) -->
-    <path d="M 691 137 L 761 96 L 816 96" fill="none" stroke="#13294B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-
-    <!-- Off-critical / low-leverage kernel (muted gray dot) -->
-    <circle cx="721" cy="129" r="3.4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
-
-    <!-- Real Bottleneck Target (Orange glow + vertical headroom vector to roof) -->
-    <line x1="787" y1="120" x2="787" y2="100" stroke="#C2590A" stroke-width="1.4" stroke-dasharray="2.5,2"/>
-    <path d="M 783.5 104 L 787 99.5 L 790.5 104" fill="none" stroke="#C2590A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="787" cy="120" r="8.5" fill="#FFEDD5"/>
-    <circle cx="787" cy="120" r="4.5" fill="#C2590A"/>
-
-    <!-- Verification / Guardrail Check Badge (top-right corner, clear of ceiling line) -->
-    <circle cx="831" cy="95" r="8" fill="#DCFCE7" stroke="#15803D" stroke-width="1.1"/>
-    <path d="M 827.5 95 L 830 97.6 L 834.8 92.5" fill="none" stroke="#15803D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="681" cy="95" r="8" fill="#DCFCE7" stroke="#15803D" stroke-width="1.1"/>
+    <path d="M 677.5 95 L 680 97.6 L 684.8 92.5" fill="none" stroke="#15803D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-    <text x="758" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.06em" fill="#C2590A">BOTTLENECK &amp; GUARDRAILS</text>
-    <text x="758" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A">mousetrap</text>
-    <text x="758" y="224" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">Pinpoint real bottlenecks and</text>
-    <text x="758" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#475569">verify optimization safety</text>
+    <text x="608" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.055em" fill="#C2590A">BOTTLENECK &amp; GUARDRAILS</text>
+    <text x="608" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#0F172A">mousetrap</text>
+    <text x="608" y="224" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#475569">Pinpoint real bottlenecks and</text>
+    <text x="608" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#475569">verify optimization safety</text>
+  </g>
+
+  <g>
+    
+  <g id="vis-mouselens">
+    <rect x="753" y="76" width="184" height="78" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Back/Left: IDE Editor Pane with line numbers & active loop decoration -->
+    <rect x="763" y="84" width="122" height="56" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="777" y1="84" x2="777" y2="140" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Line 1 (muted) -->
+    <rect x="768" y="91" width="5" height="2.5" rx="1.2" fill="#CBD5E1"/>
+    <rect x="782" y="91" width="44" height="3" rx="1.5" fill="#CBD5E1"/>
+    <!-- Line 2 (Active Loop Line + Inline Optimization Pill!) -->
+    <rect x="778" y="98.5" width="105" height="14" rx="2.5" fill="#F3F1FA"/>
+    <rect x="778" y="98.5" width="2.5" height="14" rx="1.2" fill="#5B4B8A"/>
+    <rect x="768" y="104" width="5" height="2.5" rx="1.2" fill="#5B4B8A"/>
+    <rect x="784" y="104" width="40" height="3.2" rx="1.6" fill="#5B4B8A"/>
+    <!-- Inline Δ 1x->8x pill at end of code line -->
+    <rect x="829" y="101" width="48" height="9" rx="4.5" fill="#DCFCE7" stroke="#15803D" stroke-width="0.9"/>
+    <rect x="835" y="104.3" width="36" height="2.4" rx="1.2" fill="#15803D"/>
+    <!-- Line 3 & 4 (loop body + closing) -->
+    <rect x="768" y="118" width="5" height="2.5" rx="1.2" fill="#CBD5E1"/>
+    <rect x="788" y="118" width="38" height="2.8" rx="1.4" fill="#CBD5E1"/>
+    <rect x="768" y="127" width="5" height="2.5" rx="1.2" fill="#CBD5E1"/>
+    <rect x="782" y="127" width="18" height="2.8" rx="1.4" fill="#CBD5E1"/>
+
+    <!-- Overlapping Bottom-Right: Floating Hardware Micro-Scope Hover Card -->
+    <rect x="839" y="106" width="88" height="41" rx="5.5" fill="#FFFFFF" stroke="#5B4B8A" stroke-width="1.2"/>
+    <!-- Top row: 8/8 SIMD Vector Lane Dots -->
+    <circle cx="848" cy="115" r="2.7" fill="#15803D"/>
+    <circle cx="857.5" cy="115" r="2.7" fill="#15803D"/>
+    <circle cx="867" cy="115" r="2.7" fill="#15803D"/>
+    <circle cx="876.5" cy="115" r="2.7" fill="#15803D"/>
+    <circle cx="886" cy="115" r="2.7" fill="#15803D"/>
+    <circle cx="895.5" cy="115" r="2.7" fill="#15803D"/>
+    <circle cx="905" cy="115" r="2.7" fill="#15803D"/>
+    <circle cx="914.5" cy="115" r="2.7" fill="#15803D"/>
+    <!-- Gauge 1: SIMD Before(|) -> After Peak Bar -->
+    <rect x="847" y="125" width="72" height="5.5" rx="2.75" fill="#F1F5F9"/>
+    <rect x="847" y="125" width="72" height="5.5" rx="2.75" fill="#0F766E" opacity="0.82"/>
+    <line x1="857" y1="123.2" x2="857" y2="132.3" stroke="#C2590A" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Gauge 2: Roofline / Bank Before(|) -> After Bar -->
+    <rect x="847" y="135.5" width="72" height="5.5" rx="2.75" fill="#F1F5F9"/>
+    <rect x="847" y="135.5" width="58" height="5.5" rx="2.75" fill="#5B4B8A" opacity="0.85"/>
+    <line x1="862" y1="133.7" x2="862" y2="142.8" stroke="#C2590A" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="862" y1="138.2" x2="905" y2="138.2" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="2,1.8"/>
+  </g>
+    <text x="845" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.055em" fill="#5B4B8A">IDE INLINE LENS</text>
+    <text x="845" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#0F172A">mouselens</text>
+    <text x="845" y="224" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#475569">Inspect SIMD, warps &amp; deltas</text>
+    <text x="845" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#475569">directly on editor code lines</text>
   </g>
 </svg>
