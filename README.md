@@ -34,6 +34,16 @@ Watch how changing the loop order affects memory access and the SIMD width repor
 
 ---
 
+### Demo: MouseTrap (Agent Closed-Loop · MCP & CLI)
+
+On a PyTorch `Decoder.forward` loop, MouseTrap protects the defensive copy (`L6 x.clone()` — `BLOCK_DEFENSIVE_COPY`), blocks an unsafe edit with `SEMANTIC_DRIFT · exit 2`, and verifies the branchless `torch.where` fix for `L9 PY_IMPLICIT_GPU_SYNC` (`maxAbsDiff = 0`, `inputImmutability = OK · exit 0`).
+
+<p align="center">
+  <img src="./assets/mousetrap-demo.gif" alt="MouseTrap coding agent closed-loop MCP session on PyTorch Decoder.forward: protects L6 BLOCK_DEFENSIVE_COPY, blocks unsafe edit with SEMANTIC_DRIFT exit 2, and verifies L9 PY_IMPLICIT_GPU_SYNC fix with exit 0" width="100%">
+</p>
+
+---
+
 ### Demo: MousePad (Standalone Offline Handbook)
 
 Follow an explanation from a diagram to an interactive example you can explore offline.
