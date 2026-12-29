@@ -112,7 +112,7 @@
     <circle cx="681" cy="95" r="8" fill="rgba(63, 185, 80, 0.18)" stroke="#3FB950" stroke-width="1.1"/>
     <path d="M 677.5 95 L 680 97.6 L 684.8 92.5" fill="none" stroke="#3FB950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-    <text x="608" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.055em" fill="#F0883E">BOTTLENECK &amp; GUARDRAILS</text>
+    <text x="608" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.055em" fill="#F0883E">PERFORMANCE SAFETY GATE</text>
     <text x="608" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#F0F6FC">mousetrap</text>
     <text x="608" y="224" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#8B949E">Pinpoint real bottlenecks and</text>
     <text x="608" y="241" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#8B949E">verify optimization safety</text>

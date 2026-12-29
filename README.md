@@ -16,7 +16,7 @@ Each repository is an independent tool—use whichever fits your current task.
 
 [**MouseLens**](https://github.com/MouseCastle/mouselens) — See how C++ and CUDA code maps to CPU and GPU execution. [Analysis details](https://github.com/MouseCastle/mouselens/blob/main/docs/analysis-details.md)
 
-[**MouseTrap**](https://github.com/MouseCastle/mousetrap) — Investigate bottlenecks and check whether a change helped. [How to read the evidence](https://github.com/MouseCastle/mousetrap/blob/main/docs/analysis-reference.md)
+[**MouseTrap**](https://github.com/MouseCastle/mousetrap) — Deterministic performance safety & evidence gate for C++, CUDA, and Python: fuse compiler/profiler evidence, block unsafe agent edits, and reject semantic drift or contract weakening. [How to read the evidence](https://github.com/MouseCastle/mousetrap/blob/main/docs/analysis-reference.md)
 
 [**MousePeek**](https://github.com/MouseCastle/mousepeek) — Find the implementation you need in an unfamiliar codebase. [Benchmarks](https://github.com/MouseCastle/mousepeek/blob/main/docs/benchmarks-and-architecture.md)
 
@@ -36,7 +36,7 @@ Watch how changing the loop order affects memory access and the SIMD width repor
 
 ### Demo: MouseTrap (Agent Closed-Loop · MCP & CLI)
 
-On a PyTorch `Decoder.forward` loop, MouseTrap protects the defensive copy (`L6 x.clone()` — `BLOCK_DEFENSIVE_COPY`), blocks an unsafe edit with `SEMANTIC_DRIFT · exit 2`, and verifies the branchless `torch.where` fix for `L9 PY_IMPLICIT_GPU_SYNC` (`maxAbsDiff = 0`, `inputImmutability = OK · exit 0`).
+On a PyTorch `Decoder.forward` loop, MouseTrap protects the defensive copy (`L6 x.clone()` — `BLOCK_DEFENSIVE_COPY`) and rejects an unsafe edit at the equivalence gate (`SEMANTIC_DRIFT` / `CONTRACT_WEAKENED · exit 2`). It then verifies the branchless `torch.where` fix for `L9 PY_IMPLICIT_GPU_SYNC` with zero drift and intact input immutability (`exit 0`).
 
 <p align="center">
   <img src="./assets/mousetrap-demo.gif" alt="MouseTrap coding agent closed-loop MCP session on PyTorch Decoder.forward: protects L6 BLOCK_DEFENSIVE_COPY, blocks unsafe edit with SEMANTIC_DRIFT exit 2, and verifies L9 PY_IMPLICIT_GPU_SYNC fix with exit 0" width="100%">
